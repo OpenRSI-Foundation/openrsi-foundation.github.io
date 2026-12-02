@@ -82,14 +82,17 @@ footer .brand-sub{font-size:11px;letter-spacing:2.5px}
 .project-top{font-size:11px}
 .research-inner{grid-template-columns:1fr;gap:40px}
 .research-inner>div:first-child{max-width:720px}
-.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .project{display:flex;flex-direction:column}
-.project-cover{display:block;width:100%;height:150px;margin:26px 0 30px;border-radius:6px;background:#0b0b0b}
-.project-bottom{margin-top:auto}
+.projects .project h3{font-size:clamp(24px,2.2vw,31px);letter-spacing:-.04em;white-space:nowrap}
+.project-cover{display:block;width:100%;height:150px;margin:auto 0 26px;padding-top:0;border-radius:6px;background:#0b0b0b}
+.projects .project p{margin-bottom:26px}
+.project-bottom{margin-top:0}
 .project-next{background:transparent;border:1px dashed #4a4a4a;color:#9a9a9a}
 .project-next:hover{transform:none;background:transparent;border-color:#4a4a4a}
 .project-next h3{color:#bdbdbd}
 .advisors-section .source-link{margin-top:0}
+@media(max-width:960px){.projects{grid-template-columns:1fr}}
 @media(max-width:700px){.hero-centered{padding-top:28px}.projects{grid-template-columns:1fr}.project-cover{height:130px}.intro,.mission p:last-child,.project p{font-size:15px}}
 
 /* Design ideas, batch 1b: standalone statement and news list. */
